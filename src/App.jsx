@@ -1,0 +1,19 @@
+import { Routes, Route, Navigate } from 'react-router-dom'
+import Home from './pages/Home.jsx'
+import Login from './pages/Login.jsx'
+import Signup from './pages/Signup.jsx'
+
+// Route table: only the three pages that are built so far.
+// The app opens on the login page, as agreed for the team project.
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Login />} />
+      <Route path="/home" element={<Home />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
+      {/* any other address goes back home instead of showing a blank page */}
+      <Route path="*" element={<Navigate to="/home" replace />} />
+    </Routes>
+  )
+}
