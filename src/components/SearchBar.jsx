@@ -1,7 +1,7 @@
 // The search strip used in the hero of the home page.
 export default function SearchBar() {
   return (
-    <form className="flex w-full max-w-3xl flex-col gap-2 rounded-3xl bg-white p-2 shadow-hover md:flex-row md:items-center md:rounded-full">
+    <form className="flex w-full max-w-3xl flex-col gap-2 rounded-3xl bg-card p-2 shadow-hover md:flex-row md:items-center md:rounded-full">
       <div className="flex min-w-0 flex-[1.6] items-center gap-2 px-4 py-2">
         <span className="msym text-ink-muted">search</span>
         <input
@@ -11,7 +11,7 @@ export default function SearchBar() {
         />
       </div>
 
-      <div className="hidden h-8 w-px bg-surface-muted2 md:block" />
+      <div className="hidden h-8 w-px bg-muted2 md:block" />
 
       <div className="flex items-center gap-2 px-4 py-2">
         <span className="msym text-ink-muted">location_on</span>
@@ -24,7 +24,7 @@ export default function SearchBar() {
         </select>
       </div>
 
-      <div className="hidden h-8 w-px bg-surface-muted2 md:block" />
+      <div className="hidden h-8 w-px bg-muted2 md:block" />
 
       <div className="flex items-center gap-2 px-4 py-2">
         <span className="msym text-ink-muted">calendar_month</span>

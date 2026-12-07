@@ -1,7 +1,7 @@
 // One destination / hidden-gem card.
 export default function PlaceCard({ place }) {
   return (
-    <article className="group overflow-hidden rounded-card border border-surface-muted2 bg-white shadow-card transition hover:shadow-hover">
+    <article className="group overflow-hidden rounded-xl border border-muted2 bg-card shadow-card transition hover:shadow-hover">
       <div className="relative h-44 overflow-hidden">
         <img
           src={place.image}
@@ -32,7 +32,7 @@ export default function PlaceCard({ place }) {
           </span>
         </div>
 
-        <div className="mt-4 flex items-center justify-between border-t border-surface-muted2 pt-3">
+        <div className="mt-4 flex items-center justify-between border-t border-muted2 pt-3">
           <span className="text-sm font-bold text-primary">{place.price}</span>
           <button className="btn-outline px-3 py-1.5 text-xs">
             <span className="msym text-[14px]">add</span> Add to AI Trip

@@ -57,10 +57,10 @@ export default function Login() {
             <button
               onClick={() => setRole('traveler')}
               className={
-                'flex items-center justify-center gap-2 rounded-control border px-4 py-3 text-sm font-semibold transition ' +
+                'flex items-center justify-center gap-2 rounded-lg border px-4 py-3 text-sm font-semibold transition ' +
                 (role === 'traveler'
                   ? 'border-primary bg-primary/5 text-primary'
-                  : 'border-surface-muted2 bg-white text-ink-soft')
+                  : 'border-muted2 bg-card text-ink-soft')
               }
             >
               <span className="msym text-[18px]">public</span> Traveler
@@ -68,10 +68,10 @@ export default function Login() {
             <button
               onClick={() => setRole('guide')}
               className={
-                'flex items-center justify-center gap-2 rounded-control border px-4 py-3 text-sm font-semibold transition ' +
+                'flex items-center justify-center gap-2 rounded-lg border px-4 py-3 text-sm font-semibold transition ' +
                 (role === 'guide'
                   ? 'border-primary bg-primary/5 text-primary'
-                  : 'border-surface-muted2 bg-white text-ink-soft')
+                  : 'border-muted2 bg-card text-ink-soft')
               }
             >
               <span className="msym text-[18px]">explore</span> Local Guide
@@ -112,7 +112,7 @@ export default function Login() {
               </button>
             </div>
 
-            {error && <p className="rounded-control bg-error/10 px-3 py-2 text-xs font-semibold text-error">{error}</p>}
+            {error && <p className="rounded-lg bg-danger/10 px-3 py-2 text-xs font-semibold text-danger">{error}</p>}
 
             <button className="btn-primary w-full justify-center" disabled={busy}>
               {busy ? 'Signing in…' : 'Login'} <span className="msym text-[18px]">arrow_forward</span>
@@ -123,7 +123,7 @@ export default function Login() {
           </form>
 
           <div className="my-6 flex items-center gap-3 text-xs text-ink-muted">
-            <span className="h-px flex-1 bg-surface-muted2" /> or continue with <span className="h-px flex-1 bg-surface-muted2" />
+            <span className="h-px flex-1 bg-muted2" /> or continue with <span className="h-px flex-1 bg-muted2" />
           </div>
 
           <div className="grid grid-cols-2 gap-3">

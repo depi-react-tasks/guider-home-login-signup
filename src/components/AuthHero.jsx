@@ -8,7 +8,7 @@ export default function AuthHero({ city, temperature, mood, tip, tipPlace, tipPr
 
       <div className="absolute inset-0 flex flex-col justify-between p-4 text-white md:p-6">
         <div className="flex items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white md:h-11 md:w-11">
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-card md:h-11 md:w-11">
             <img src="img/logo-mark.png" alt="Guider logo" className="h-6 w-auto md:h-7" />
           </span>
           <span className="text-lg font-extrabold md:text-xl">Guider</span>

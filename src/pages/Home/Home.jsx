@@ -87,13 +87,13 @@ export default function Home() {
           {categories.map((cat) => (
             <button
               key={cat.label}
-              className="flex items-center gap-2 rounded-full border border-surface-muted2 bg-white px-4 py-2 text-sm font-semibold text-ink-soft transition hover:border-primary hover:text-primary"
+              className="flex items-center gap-2 rounded-full border border-muted2 bg-card px-4 py-2 text-sm font-semibold text-ink-soft transition hover:border-primary hover:text-primary"
             >
               <span className="msym text-[18px] text-primary">{cat.icon}</span>
               {cat.label}
             </button>
           ))}
-          <button className="flex items-center gap-2 rounded-full border border-surface-muted2 bg-white px-4 py-2 text-sm font-semibold text-ink-soft">
+          <button className="flex items-center gap-2 rounded-full border border-muted2 bg-card px-4 py-2 text-sm font-semibold text-ink-soft">
             More <span className="msym text-[18px]">expand_more</span>
           </button>
         </div>
@@ -142,7 +142,7 @@ export default function Home() {
             <div className="mt-6 space-y-4">
               <label className="block">
                 <span className="mb-1 block text-xs font-semibold text-white/60">Your Preferred Vibe / City</span>
-                <select className="w-full rounded-control bg-white/10 px-4 py-3 text-sm text-white focus:outline-none">
+                <select className="w-full rounded-lg bg-white/10 px-4 py-3 text-sm text-white focus:outline-none">
                   <option>Cairo &amp; Pyramids Highlights</option>
                   <option>Luxor &amp; Aswan Nile Cruise</option>
                   <option>Sinai Coastal &amp; Bedouin Trek</option>
@@ -153,7 +153,7 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-3">
                 <label className="block">
                   <span className="mb-1 block text-xs font-semibold text-white/60">Budget Tier</span>
-                  <select className="w-full rounded-control bg-white/10 px-3 py-3 text-sm text-white focus:outline-none">
+                  <select className="w-full rounded-lg bg-white/10 px-3 py-3 text-sm text-white focus:outline-none">
                     <option>Balanced ($$)</option>
                     <option>Backpacker ($)</option>
                     <option>Luxury / Private ($$$)</option>
@@ -161,7 +161,7 @@ export default function Home() {
                 </label>
                 <label className="block">
                   <span className="mb-1 block text-xs font-semibold text-white/60">Travelers</span>
-                  <select className="w-full rounded-control bg-white/10 px-3 py-3 text-sm text-white focus:outline-none">
+                  <select className="w-full rounded-lg bg-white/10 px-3 py-3 text-sm text-white focus:outline-none">
                     <option>2 Travelers</option>
                     <option>Solo Adventurer</option>
                     <option>Family (3-5)</option>
@@ -172,7 +172,7 @@ export default function Home() {
 
               <Link
                 to={isLoggedIn() ? '/planner' : '/login'}
-                className="btn-primary w-full justify-center bg-primary-container text-primary-ink hover:bg-white"
+                className="btn-primary w-full justify-center bg-primary-container text-primary-ink hover:bg-card"
               >
                 <span className="msym text-[18px]">auto_awesome</span> Plan My Trip
               </Link>
@@ -200,7 +200,7 @@ export default function Home() {
 
       {/* ---------- TESTIMONIAL ---------- */}
       <section className="container-page mt-16">
-        <div className="rounded-[28px] border border-surface-muted2 bg-white p-8 md:p-10">
+        <div className="rounded-[28px] border border-muted2 bg-card p-8 md:p-10">
           <span className="msym text-4xl text-primary">format_quote</span>
           <h2 className="mt-2 text-2xl font-extrabold text-primary-ink">What Our Travelers Say</h2>
           <div className="mt-4 flex gap-1 text-gold">
