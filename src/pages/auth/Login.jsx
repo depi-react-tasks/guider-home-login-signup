@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import AuthHero from '../components/AuthHero.jsx'
-import { api, demoSession, isLoggedIn, saveSession } from '../lib/api.js'
+import AuthHero from '../../components/AuthHero.jsx'
+import { api, demoSession, isLoggedIn, saveSession } from '../../lib/api.js'
 
 export default function Login() {
   const [role, setRole] = useState('traveler')

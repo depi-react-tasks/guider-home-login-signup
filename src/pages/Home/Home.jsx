@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import Navbar from '../components/Navbar.jsx'
-import Footer from '../components/Footer.jsx'
-import SearchBar from '../components/SearchBar.jsx'
-import SectionHeader from '../components/SectionHeader.jsx'
-import PlaceCard from '../components/PlaceCard.jsx'
-import { categories, destinations, hiddenGems, heroSlides, planSteps } from '../data/places.js'
-import { isLoggedIn } from '../lib/api.js'
+import Navbar from '../../components/Navbar.jsx'
+import Footer from '../../components/Footer.jsx'
+import SearchBar from '../../components/SearchBar.jsx'
+import SectionHeader from '../../components/SectionHeader.jsx'
+import PlaceCard from '../../components/PlaceCard.jsx'
+import { categories, destinations, hiddenGems, heroSlides, planSteps } from '../../data/places.js'
+import { isLoggedIn } from '../../lib/api.js'
 
 export default function Home() {
   // Simple carousel: change the hero photo every 6 seconds.
